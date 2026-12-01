@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup | Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Build | Résumé
         uses: xu-cheng/latex-action@v4
@@ -27,7 +27,7 @@ jobs:
 
       - name: Upload PDFs
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pdfs
           path: |
@@ -48,7 +48,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Setup | Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Download PDFs
         uses: actions/download-artifact@v8
@@ -61,7 +61,7 @@ jobs:
           mv resume.pdf coverletter.pdf pub/
 
       - name: Setup | Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
