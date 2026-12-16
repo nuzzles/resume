@@ -15,6 +15,9 @@
   \uline{#1}%
 }
 
+% Keep linked labels a consistent distance from their icons.
+\newcommand{\resumeIconLink}[3]{\faIcon{#1}\hspace{0.45em}\href{#2}{#3}}
+
 % Add heading commands
 \newcommand{\mySubHeading}[4]{
   \vspace{-2pt}\item
@@ -47,7 +50,7 @@
 \newcommand{\mySubItem}[1]{\myItem{#1}\vspace{-4pt}}
 \newcommand{\mySubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=8pt]}
 \newcommand{\mySubHeadingListEnd}{\end{itemize}}
-\newcommand{\myItemListStart}{\begin{itemize}}
+\newcommand{\myItemListStart}{\begin{itemize}[leftmargin=1.8em]}
 \newcommand{\myItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 % Add lettering commands
